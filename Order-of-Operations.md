@@ -1,4 +1,3 @@
-# Order of Operations
 ProtectionPerms checks several permission nodes each time a player performs an action.
 
 ## Order
