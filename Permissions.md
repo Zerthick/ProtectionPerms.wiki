@@ -1,7 +1,7 @@
 # Permissions
 ProtectionPerms manages what actions players can perform based on their permissions. This page documents permission nodes that ProtectionPerms checks for a given action.
 
-### Remember, by default, players cannot perform any actions without permissions being granted.
+### Remember, by default, players cannot perform any actions without permissions being granted. Change the [mode](https://github.com/Zerthick/ProtectionPerms/wiki/Configuration#mode) to invert this.
 
 ## Assumptions
 This Wiki assumes that you are running ProtectionPerms in the default mode; whitelist, unless otherwise specified. In whitelist mode, players cannot perform an action without the proper permission. In blacklist mode, players can perform all actions, unless they have the permission associated with the action.
