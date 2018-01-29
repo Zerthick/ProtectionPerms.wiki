@@ -1,6 +1,3 @@
-# **WARNING!**
-**This page is for a beta version of ProtectionPerms! See [Inverting Permissions on the current README](https://github.com/Zerthick/ProtectionPerms#inverting-permissions) for more info!**
-
 ProtectionPerms tries to be simple in code, usage, and configuration.
 For that reason, there is only one configuration option: `mode`.
 
